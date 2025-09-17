@@ -1,6 +1,8 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
+import Layout from "./components/Layout";
+import BackgroundGradientProviders from "./BackgroundGradientProviders";
+import { Toaster } from "react-hot-toast";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -22,7 +24,11 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <Layout>
+          <BackgroundGradientProviders>
+            {children} <Toaster position="bottom-center" reverseOrder={false} />
+          </BackgroundGradientProviders>{" "}
+        </Layout>
       </body>
     </html>
   );
