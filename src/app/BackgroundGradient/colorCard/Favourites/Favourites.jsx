@@ -17,7 +17,7 @@ export default function Favourites() {
   );
 
   const counts = filterFavorites.filter((count) => count.name).length;
-  console.log(filterFavorites, "///");
+
 
   let cssF = filterFavorites.category;
 

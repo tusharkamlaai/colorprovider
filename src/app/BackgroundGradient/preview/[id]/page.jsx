@@ -22,7 +22,7 @@ const preview = () => {
   const backgroundImage = sp.get("backgroundImage");
   const category = sp.get("category");
   const hex = sp.get("hex");
-  console.log(hex, "sex");
+
 
   function extractText(node) {
     if (node == null || typeof node === "boolean") return "";
@@ -89,7 +89,7 @@ const preview = () => {
               background:{String(background)}
             </span> */}
             <span className="block text-white">
-              {hex ? "Hx Code:" : ""}
+              {hex ? "Hex Code:" : ""}
               {hex.length < 0 ? "" : hex}
             </span>
             <span className="block text-white">

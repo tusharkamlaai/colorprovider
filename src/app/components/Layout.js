@@ -7,6 +7,8 @@ import { usePathname } from "next/navigation";
 const navigation = [
   { name: "Introduction", href: "/" },
   { name: "Background Gradient", href: "/BackgroundGradient" },
+  { name: "Colors", href: "/colors" },
+  { name: "Color Maker", href: "/colorMaker" },
 ];
 
 export default function Layout({ children }) {
@@ -101,9 +103,10 @@ export default function Layout({ children }) {
           </div>
         </main> */}
 
-        <main className="flex-1 overflow-x-hidden overflow-y-auto" 
-        aria-hidden> {children}</main>
-       
+        <main className="flex-1 overflow-x-hidden overflow-y-auto" aria-hidden>
+          {" "}
+          {children}
+        </main>
       </div>
     </div>
   );

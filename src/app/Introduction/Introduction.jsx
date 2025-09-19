@@ -1,4 +1,7 @@
 "use client";
+
+import { AllData } from "../data/BackgroundGradient/AllData";
+
 export default function GradientShowcase() {
 
   return (
@@ -26,6 +29,8 @@ export default function GradientShowcase() {
           </div>
         </section>
       </main>
+      
     </div>
+   
   );
 }

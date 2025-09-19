@@ -9,6 +9,8 @@ const navigation = [
   { name: "Introduction", href: "/", icon: Introduction},
   { name: "Background Gradient", href: "/BackgroundGradient", icon: BackgroundGradient},
   { name: "Colors", href: "/colors", icon: BackgroundGradient},
+  { name: "Color Maker", href: "/colorMaker", icon: BackgroundGradient},
+
 ];
 
 export default function Sidebar() {
